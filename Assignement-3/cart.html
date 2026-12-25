@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cart | LevelUp Gaming</title>
+  <link rel="icon" href="data:,">
+  <link href="assets/bootstrap.min.css" rel="stylesheet">
+  <link href="styles.css" rel="stylesheet">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="border-bottom">
+    <nav class="navbar container navbar-expand navbar-light py-3" aria-label="Main navigation">
+      <a class="navbar-brand fw-bold" href="index.html">LevelUp Gaming</a>
+      <ul class="navbar-nav ms-auto flex-row gap-3">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="index.html#products">Products</a></li>
+        <li class="nav-item"><a class="nav-link" href="cart.html">Cart <span id="cart-count" class="badge bg-success">0</span></a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container py-4 py-md-5">
+    <h1 class="mb-3">Your cart</h1>
+    <p id="message" role="status" aria-live="polite"></p>
+    <div class="row g-4">
+      <section class="col-12 col-lg-7" aria-label="Cart items">
+        <div id="cart-items"><p>Loading cart...</p></div>
+        <a href="index.html#products" class="btn btn-outline-success mt-3">Continue shopping</a>
+      </section>
+      <section class="col-12 col-lg-5" aria-label="Checkout">
+        <div class="card p-4">
+          <h2 class="h4">Checkout</h2>
+          <p class="d-flex justify-content-between border-bottom pb-3">
+            <strong>Total</strong>
+            <strong id="cart-total">Rs. 0</strong>
+          </p>
+          <form id="checkout-form" novalidate>
+            <div class="mb-3">
+              <label for="name" class="form-label">Full name</label>
+              <input id="name" name="name" class="form-control" type="text" autocomplete="name" required aria-describedby="name-error">
+              <small id="name-error" class="text-danger"></small>
+            </div>
+            <div class="mb-3">
+              <label for="email" class="form-label">Email</label>
+              <input id="email" name="email" class="form-control" type="email" autocomplete="email" required aria-describedby="email-error">
+              <small id="email-error" class="text-danger"></small>
+            </div>
+            <div class="mb-3">
+              <label for="phone" class="form-label">Phone</label>
+              <input id="phone" name="phone" class="form-control" type="tel" placeholder="0300-1234567" autocomplete="tel" required aria-describedby="phone-error">
+              <small id="phone-error" class="text-danger"></small>
+            </div>
+            <div class="mb-3">
+              <label for="address" class="form-label">Delivery address</label>
+              <textarea id="address" name="address" class="form-control" rows="3" autocomplete="street-address" required aria-describedby="address-error"></textarea>
+              <small id="address-error" class="text-danger"></small>
+            </div>
+            <button id="place-order" class="btn btn-success w-100" type="submit" disabled>Place order</button>
+          </form>
+          <p id="order-message" class="mb-0 mt-3" role="status" aria-live="polite"></p>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer id="footer" class="bg-dark text-white text-center py-3">
+    <p class="mb-1">&copy; 2026 LevelUp Gaming</p>
+    <p class="mb-0">Contact us: <a class="link-light" href="mailto:fa24-bcs-148@cuilahore.edu.pk">fa24-bcs-148@cuilahore.edu.pk</a></p>
+  </footer>
+</body>
+</html>

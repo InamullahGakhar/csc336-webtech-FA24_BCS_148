@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Product | LevelUp Gaming</title>
+  <link rel="icon" href="data:,">
+  <link href="assets/bootstrap.min.css" rel="stylesheet">
+  <link href="styles.css" rel="stylesheet">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="border-bottom">
+    <nav class="navbar container navbar-expand navbar-light py-3" aria-label="Main navigation">
+      <a class="navbar-brand fw-bold" href="index.html">LevelUp Gaming</a>
+      <ul class="navbar-nav ms-auto flex-row gap-3">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="index.html#products">Products</a></li>
+        <li class="nav-item"><a class="nav-link" href="cart.html">Cart <span id="cart-count" class="badge bg-success">0</span></a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container py-4 py-md-5">
+    <a href="index.html#products" class="d-inline-block mb-3">&larr; Back to products</a>
+    <p id="message" role="status" aria-live="polite"></p>
+    <section id="product-detail" class="row g-4 align-items-start">
+      <p>Loading product...</p>
+    </section>
+  </main>
+
+  <footer id="footer" class="bg-dark text-white text-center py-3">
+    <p class="mb-1">&copy; 2026 LevelUp Gaming</p>
+    <p class="mb-0">Contact us: <a class="link-light" href="mailto:fa24-bcs-148@cuilahore.edu.pk">fa24-bcs-148@cuilahore.edu.pk</a></p>
+  </footer>
+</body>
+</html>
