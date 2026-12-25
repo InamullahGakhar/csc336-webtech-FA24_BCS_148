@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "name": "Pulse Core Wired Gaming Mouse",
+    "price": 4500,
+    "image": "assets/product-1.jpg",
+    "alt": "Black wired gaming mouse",
+    "description": "A comfortable wired mouse for everyday gaming. It has responsive controls and a simple design for a gaming setup."
+  },
+  {
+    "id": 2,
+    "name": "Striker 87 Mechanical Keyboard",
+    "price": 12900,
+    "image": "assets/product-2.jpg",
+    "alt": "Mechanical gaming keyboard",
+    "description": "A compact mechanical keyboard with 87 keys for a comfortable gaming setup."
+  },
+  {
+    "id": 3,
+    "name": "Echo Surround Gaming Headset",
+    "price": 8750,
+    "image": "assets/product-3.jpg",
+    "alt": "Over-ear gaming headset",
+    "description": "An over-ear gaming headset for immersive sound and clear team communication."
+  },
+  {
+    "id": 4,
+    "name": "Vortex Pro Wireless Mouse",
+    "price": 18500,
+    "image": "assets/product-4.jpg",
+    "alt": "Wireless gaming mouse",
+    "description": "A wireless gaming mouse for a clean setup and responsive control."
+  },
+  {
+    "id": 5,
+    "name": "Starter Forge Gaming PC",
+    "price": 185000,
+    "image": "assets/product-5.jpg",
+    "alt": "Desktop gaming computer",
+    "description": "A desktop gaming PC designed for an entry-level gaming setup."
+  },
+  {
+    "id": 6,
+    "name": "GeForce RTX 4070 Super 12GB",
+    "price": 219000,
+    "image": "assets/product-6.jpg",
+    "alt": "Gaming graphics card",
+    "description": "A 12GB graphics card for demanding games and high-resolution graphics."
+  },
+  {
+    "id": 7,
+    "name": "Arc Wireless Game Controller",
+    "price": 7200,
+    "image": "assets/product-7.jpg",
+    "alt": "Wireless game controller",
+    "description": "A wireless controller for comfortable gaming from your desk or sofa."
+  },
+  {
+    "id": 8,
+    "name": "Nova 27-inch QHD 165Hz Monitor",
+    "price": 96000,
+    "image": "assets/product-8.jpg",
+    "alt": "Wide gaming monitor",
+    "description": "A 27-inch QHD monitor with a 165Hz refresh rate for smooth gameplay."
+  }
+]

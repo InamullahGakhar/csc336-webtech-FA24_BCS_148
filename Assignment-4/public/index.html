@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LevelUp Gaming</title>
+  <link rel="icon" href="data:,">
+  <link href="assets/bootstrap.min.css" rel="stylesheet">
+  <link href="styles.css" rel="stylesheet">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="border-bottom">
+    <nav class="navbar container navbar-expand navbar-light py-3" aria-label="Main navigation">
+      <a class="navbar-brand fw-bold" href="index.html">LevelUp Gaming</a>
+      <ul class="navbar-nav ms-auto flex-row gap-3">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="index.html#products">Products</a></li>
+        <li class="nav-item"><a class="nav-link" href="cart.html">Cart <span id="cart-count" class="badge bg-success">0</span></a></li>
+        <li class="nav-item"><a class="nav-link" id="account-link" href="login.html">Login</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero-banner text-white">
+    <div class="container py-5">
+      <div class="row align-items-center">
+        <div class="col-12 col-lg-8">
+          <p class="text-uppercase small fw-bold mb-2">Gaming gear for every level</p>
+          <h1 class="display-4 fw-bold">Play your way. Level up.</h1>
+          <p class="lead mb-0">
+            From your first gaming mouse to a full-power setup, find gear that
+            fits your game and your budget.
+          </p>
+          <ul class="list-unstyled d-flex flex-wrap gap-3 mt-4 mb-0 hero-benefits">
+            <li>✓ Genuine gear</li>
+            <li>✓ Local support</li>
+            <li>✓ Options for every budget</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main class="container py-4 py-md-5">
+    <section class="mb-4">
+      <h1>Gaming products</h1>
+      <p class="text-secondary mb-0">Gaming gear for different setups and budgets.</p>
+    </section>
+
+    <p id="message" role="status" aria-live="polite"></p>
+    <section id="products" class="row g-3 g-md-4" aria-label="Gaming products">
+      <p>Loading products...</p>
+    </section>
+  </main>
+
+  <footer id="footer" class="bg-dark text-white text-center py-3">
+    <p class="mb-1">&copy; 2026 LevelUp Gaming</p>
+    <p class="mb-0">Contact us: <a class="link-light" href="mailto:fa24-bcs-148@cuilahore.edu.pk">fa24-bcs-148@cuilahore.edu.pk</a></p>
+  </footer>
+</body>
+</html>

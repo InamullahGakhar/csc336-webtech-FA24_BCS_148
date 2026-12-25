@@ -1,0 +1,19 @@
+{
+  "name": "levelup-gaming-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CSC336 Assignment 4 - Express and MongoDB",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "seed": "node seed.js",
+    "test": "node --test test.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "dotenv": "^16.6.1",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.19.1"
+  }
+}
