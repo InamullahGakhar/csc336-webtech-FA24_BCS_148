@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title><%= title %></title>
+  <link href="/bootstrap.min.css" rel="stylesheet">
+  <link href="/styles.css" rel="stylesheet">
+</head>
+<body>
+  <header class="border-bottom">
+    <nav class="navbar container navbar-expand flex-wrap navbar-light py-3" aria-label="Main navigation">
+      <a class="navbar-brand fw-bold" href="/">LevelUp Gaming</a>
+      <form class="input-group product-search" role="search" action="/search" method="get">
+        <label for="search" class="visually-hidden">Search products</label>
+        <input id="search" class="form-control" name="q" type="search" maxlength="80"
+               placeholder="Search products" value="<%= locals.q || '' %>">
+        <button class="btn btn-success" type="submit">Search</button>
+      </form>
+      <ul class="navbar-nav ms-auto flex-row gap-3">
+        <li class="nav-item"><a class="nav-link" href="/">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="/#products">Products</a></li>
+        <li class="nav-item">
+          <a class="nav-link text-nowrap" href="/cart">
+            Cart <span class="badge rounded-pill bg-success"><%= locals.cartCount || 0 %></span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+  <% if (locals.flash) { %>
+    <div class="container" aria-live="polite">
+      <% flash.success.forEach(message => { %>
+        <div class="alert alert-success my-3" role="status"><%= message %></div>
+      <% }) %>
+      <% flash.error.forEach(message => { %>
+        <div class="alert alert-danger my-3" role="alert"><%= message %></div>
+      <% }) %>
+    </div>
+  <% } %>
