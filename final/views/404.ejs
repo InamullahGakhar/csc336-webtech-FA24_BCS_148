@@ -1,0 +1,14 @@
+<%- include("partials/header") %>
+  <main class="container py-5">
+    <section class="hero-banner text-white rounded p-5">
+      <p class="text-uppercase small fw-bold">Error 404</p>
+      <h1><%= title %></h1>
+      <% if (locals.q) { %>
+        <p class="text-break">No products match “<%= q %>”. Try another name or category.</p>
+      <% } else { %>
+        <p>Try another product or return to the shop.</p>
+      <% } %>
+      <a class="btn btn-light" href="/#products">Browse products</a>
+    </section>
+  </main>
+<%- include("partials/footer") %>
